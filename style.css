@@ -1,0 +1,122 @@
+/* -----------------------------
+   Global Styles
+----------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;  /* Change background here */
+    color: #333333;              /* Default text color */
+    line-height: 1.6;
+}
+
+/* -----------------------------
+   Navbar
+----------------------------- */
+nav {
+    background-color: #333333;   /* Change navbar color here */
+    padding: 15px 0;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+nav ul li {
+    margin: 0 20px;
+}
+nav ul li a {
+    color: #ffffff;              /* Link color */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: #ffcc00;              /* Hover color */
+}
+
+/* -----------------------------
+   Sections
+----------------------------- */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #222222;
+}
+h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #555555;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #666666;
+}
+
+/* -----------------------------
+   Buttons
+----------------------------- */
+button {
+    background-color: #007bff;   /* Button color */
+    color: white;                 /* Text color */
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+button:hover {
+    background-color: #0056b3;   /* Hover button color */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+/* -----------------------------
+   Responsive Images
+----------------------------- */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* -----------------------------
+   Footer (Optional)
+----------------------------- */
+footer {
+    background-color: #222222;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+/* -----------------------------
+   Responsive adjustments
+----------------------------- */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+    nav ul li {
+        margin: 10px 0;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+}
